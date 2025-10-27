@@ -135,4 +135,4 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
-<p align="center">💻 Made with ❤️ & a lot of ☕ by <b>Thant Htet Aung</b></p>
+<p align="center">💻 Made with ❤️ & a lot of ☕ by <b><a href="https://www.thant.dev">Thant Htet Aung</b></a></p>
